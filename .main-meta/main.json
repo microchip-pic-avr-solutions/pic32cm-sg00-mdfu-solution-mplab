@@ -1,0 +1,77 @@
+{
+    "metaDataVersion": "1.0.0",
+    "category": "com.microchip.ide.project",
+    "content": {
+        "metaDataVersion": "1.3.0",
+        "name": "com.microchip.mcu.mplabx.project.pic32cm-sg00-mdfu-solution-mplab",
+        "version": "1.0.0",
+        "displayName": "Microchip Device Firmware Update (MDFU) Bootloader Solution for PIC32CM SG Curiosity Pro Development Kit",
+        "projectName": "pic32cm-sg00-mdfu-solution-mplab",
+        "shortDescription": "This repository contains two MPLAB® X projects designed to showcase the MDFU ecosystem on the PIC32CM family.",
+        "ide": {
+            "name": "MPLAB X",
+            "semverRange": "^6.30.0"
+        },
+        "compiler": [
+            {
+                "name": "XC32",
+                "semverRange": "^5.10.0"
+            }
+        ],
+        "dfp": {
+            "name": "PIC32CM-SG00_DFP",
+            "semverRange": "^1.0.31"
+        },
+        "configurator": {
+            "name": "MCC",
+            "semverRange": "^5.8.2"
+        },
+        "device": {
+            "metaDataVersion": "1.0.0",
+            "category": "com.microchip.portal.contentRef",
+            "content": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.device",
+                "name": "PIC32CM5112SG00100",
+                "versionRange": "*"
+            }
+        },
+        "author": "Microchip",
+        "peripherals": [
+            "FCR",
+            "FCW",
+            "SERCOM",
+            "STDIO",
+            "RSTC",
+            "CSP",
+            "DSU",
+            "Core"
+        ],
+        "keywords": [
+            "Harmony",
+            "MCC",
+            "Curiosity",
+            "Curiosity Pro",
+            "Bootloader",
+            "Memory",
+            "UART Protocol",
+            "Serial Communication",
+            "Microchip Device Firmware Update",
+            "Firmware Upgrade",
+            "MDFU",
+            "Virtual COM Port",
+            "File Transfer Protocol"
+        ],
+        "additionalData": {
+            "longDescription": {
+                "metaDataVersion": "1.0.0",
+                "category": "com.microchip.portal.fileRef",
+                "content": {
+                    "metaDataVersion": "1.0.0",
+                    "fileName": "./README.md",
+                    "mimeType": "text/markdown"
+                }
+            }
+        }
+    }
+}
