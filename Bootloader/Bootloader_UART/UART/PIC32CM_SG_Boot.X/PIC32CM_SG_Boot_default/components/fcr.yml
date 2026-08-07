@@ -1,0 +1,45 @@
+configVersion: 1.0.0
+componentName: fcr
+coreVersion: 5.9.0
+device: PIC32CM5112SG00100
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: fcr
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: csp
+  type: package
+  version: v3.25.1
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments: {}
+  elementPosition: {}
+  symbols:
+    FCR_ADRWS:
+      attributes:
+        id: FCR_ADRWS
+        label: Address Wait State Enable
+      type: Boolean
+    FCR_AUTOWS:
+      attributes:
+        id: FCR_AUTOWS
+        label: Automatic Wait State Enable
+      type: Boolean
+    FCR_CRC:
+      attributes:
+        id: FCR_CRC
+        label: CRC Enable
+      type: Boolean
+    FCR_FWS:
+      attributes:
+        id: FCR_FWS
+        label: Wait States (FWS)
+      type: Integer
+    FCR_INSTANCE_NAME:
+      attributes:
+        id: FCR_INSTANCE_NAME
+        label: FCR_INSTANCE_NAME
+      type: String
+  userData: {}
